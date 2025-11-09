@@ -1,0 +1,61 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.class
+*.jar
+
+# Language-specific build artifacts
+c/for_loop
+c/foreach
+c/map_reduce
+c/cjson/
+c/*.zip
+
+go/for_loop
+go/foreach
+go/map_reduce
+
+java/*.class
+
+# Data files (too large for git)
+data/*.json
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Java
+*.class
+*.jar
+!java/gson.jar
+
+# Go
+*.exe
+*.test
+*.prof
+
+# C
+*.a
+*.so
+*.dylib
+
